@@ -68,12 +68,16 @@ It accepts a single verse (`Book C:V`), a range (`Book C:V-V2`), a range across 
 bible-lesson-analysis/
   bible-lesson-analysis.skill       packaged skill
   scripts/vdc_lookup.py             verse lookup
-  references/VDC-Romanian-Bible.xml Romanian VDC text
+  references/RomanianBible.xml Romanian VDC text
 bible-lesson-teaching-plan/
   (same structure)
 ```
 
 The `SKILL.md` files exist only inside the archives.
+
+## Credits
+
+The Bible file, `RomanianBible.xml`, comes from the [Beblia/Holy-Bible-XML-Format](https://github.com/Beblia/Holy-Bible-XML-Format) repository, which collects Bible translations in XML format. Thanks to its maintainers for making it available.
 
 ## Bible text copyright
 

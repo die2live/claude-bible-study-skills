@@ -25,7 +25,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 
 XML_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                        "..", "references", "VDC-Romanian-Bible.xml")
+                        "..", "references", "RomanianBible.xml")
 
 # Book order of the Protestant canon, as numbered in the XML (1 = Geneza ... 66 = Apocalipsa).
 BOOKS = [
